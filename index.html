@@ -154,6 +154,54 @@ footer { border-top: 1px solid #343a50; }
 @keyframes enter { from { opacity: 0; transform: translateY(19px); } to { opacity: 1; transform: translateY(0); } }
 [data-reveal].reveal-ready { transition: transform .55s ease, opacity .55s ease; }
 [data-reveal].reveal-pending { transform: translateY(15px); opacity: 0; }
+
+.resume-section { background: linear-gradient(145deg, #10121b, #19182a 58%, #10121b); border-top: 1px solid #2e3347; }
+.resume-layout { display: grid; grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); gap: 1rem; align-items: stretch; }
+.resume-card { position: relative; overflow: hidden; padding: clamp(1.35rem, 3.2vw, 2.2rem); border: 1px solid #4b4565; border-radius: 1rem; background: linear-gradient(145deg, #20243a, #181a29 68%); box-shadow: 0 1.4rem 3.6rem #07081180; }
+.resume-card::after { content: ""; position: absolute; width: 15rem; height: 15rem; right: -7rem; top: -8rem; border-radius: 50%; border: 1px solid #c4b9ff45; box-shadow: 0 0 0 2rem #c4b9ff08, 0 0 0 4rem #c4b9ff06; pointer-events: none; }
+.resume-card-top { display: flex; align-items: center; gap: .8rem; margin-bottom: 1.7rem; }
+.resume-mark { display: grid; place-items: center; width: 2.8rem; height: 2.8rem; border-radius: .72rem; background: var(--lime); color: #202716; font: 750 .95rem var(--mono); }
+.resume-kind { color: #cbc6ed; font: 650 .82rem/1.5 var(--mono); letter-spacing: .04em; }
+.resume-card h3 { font-size: clamp(1.65rem, 3vw, 2.25rem); letter-spacing: -.055em; }
+.resume-role { color: var(--muted); margin-top: .48rem; }
+.resume-chips { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1rem; }
+.resume-chips span { border: 1px solid #424862; border-radius: 2rem; padding: .36rem .63rem; color: #e6e2fa; font-size: .86rem; }
+.resume-rule { height: 1px; margin: 1.4rem 0 1.15rem; background: #3d4257; }
+.resume-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: .7rem; }
+.resume-stats strong { display: block; color: var(--lime); font: 750 1.65rem var(--mono); letter-spacing: -.06em; }
+.resume-stats span { display: block; margin-top: .25rem; color: #c1c6d7; font-size: .84rem; line-height: 1.4; }
+.resume-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .7rem; margin-top: 1.55rem; }
+.resume-hint { color: #b7bdd1; font-size: .88rem; }
+.resume-aside { display: grid; gap: 1rem; }
+.resume-story, .resume-point { border: 1px solid #343a50; border-radius: .9rem; background: #171a27; }
+.resume-story { padding: clamp(1.3rem, 3vw, 1.9rem); }
+.resume-story .eyebrow { margin-bottom: .62rem; }
+.resume-story h3 { font-size: clamp(1.35rem, 2.5vw, 1.85rem); letter-spacing: -.04em; }
+.resume-story p:not(.eyebrow) { margin-top: .7rem; color: var(--muted); }
+.resume-points { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; }
+.resume-point { padding: 1rem 1.05rem; }
+.resume-point strong { display: block; color: #e4ddff; font-size: .96rem; }
+.resume-point span { display: block; margin-top: .35rem; color: var(--muted); font-size: .86rem; line-height: 1.5; }
+.contact { border-top: 1px solid #2e3347; }
+.contact-intro { max-width: 42rem; }
+.contact-intro h2 { font-size: clamp(2.4rem, 5vw, 4.2rem); letter-spacing: -.06em; }
+.contact-intro p { margin-top: .72rem; color: var(--muted); }
+.contact-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .85rem; margin-top: 2rem; }
+.contact-card { min-width: 0; display: flex; align-items: center; gap: .95rem; padding: 1.05rem 1.15rem; border: 1px solid #3a4056; border-radius: .8rem; background: linear-gradient(145deg, #1d2132, #171a27); text-decoration: none; transition: border-color .2s ease, transform .2s ease, background .2s ease; }
+a.contact-card:hover { transform: translateY(-3px); border-color: #8c7bd0; background: #20243a; }
+.contact-icon { flex: 0 0 2.75rem; width: 2.75rem; height: 2.75rem; display: grid; place-items: center; border-radius: .75rem; background: #2d3150; color: var(--violet); font: 750 .85rem var(--mono); }
+.contact-card:nth-child(2) .contact-icon { background: #263944; color: #9dd8e4; }
+.contact-card:nth-child(3) .contact-icon { background: #3c354a; color: #e0bcff; }
+.contact-card:nth-child(4) .contact-icon { background: #39402a; color: var(--lime); }
+.contact-copy { min-width: 0; }
+.contact-copy small, .contact-copy strong, .contact-copy span { display: block; }
+.contact-copy small { color: #b4bbcd; font: 650 .78rem var(--mono); letter-spacing: .05em; text-transform: uppercase; }
+.contact-copy strong { margin-top: .18rem; overflow-wrap: anywhere; font-size: 1rem; }
+.contact-copy span { margin-top: .15rem; color: var(--muted); font-size: .86rem; }
+.contact-tail { margin-top: 1.2rem !important; color: #bbc1d3 !important; font-size: .91rem; }
+@media (max-width: 57rem) { .resume-layout { grid-template-columns: 1fr; } }
+@media (max-width: 40rem) { .contact-grid, .resume-points { grid-template-columns: 1fr; } .resume-stats { gap: .4rem; } .resume-stats strong { font-size: 1.35rem; } .resume-stats span { font-size: .82rem; } }
+
 @media (max-width: 57rem) {
   .hero-grid { grid-template-columns: minmax(0, 1fr); }
   h1 { max-width: 16ch; }
@@ -192,7 +240,7 @@ footer { border-top: 1px solid #343a50; }
     <div class="wrap nav">
       <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">AK</span> Aravinthkumar L</a>
       <nav aria-label="Main navigation">
-        <a href="#work">Work</a><a href="#fixes">Bug fixes</a><a href="#capabilities">Skills</a><a href="#experience">Experience</a>
+        <a href="#work">Work</a><a href="#fixes">Bug fixes</a><a href="#capabilities">Skills</a><a href="#experience">Experience</a><a href="#resume">Résumé</a><a href="#contact">Contact</a>
       </nav>
     </div>
   </header>
@@ -432,10 +480,48 @@ footer { border-top: 1px solid #343a50; }
         </div>
       </div>
     </section>
-    <section class="contact" id="contact" aria-labelledby="contact-title">
+    <section class="section resume-section" id="resume" aria-labelledby="resume-title">
       <div class="wrap">
-        <div><h2 id="contact-title">Let’s talk Angular.</h2><p>Open to Senior Angular Developer and Senior Frontend Engineer roles.</p></div>
-        <a class="button primary" href="https://www.linkedin.com/in/aravinthkumar-l-221b49249/">Connect on LinkedIn</a>
+        <div class="section-heading">
+          <div><p class="eyebrow">Résumé</p><h2 id="resume-title">Less scrolling.<br>More signal.</h2></div>
+          <p>A quick, recruiter-friendly snapshot of my Angular experience. The full PDF is available on request while I keep personal contact details off this public page.</p>
+        </div>
+        <div class="resume-layout">
+          <article class="resume-card" data-reveal>
+            <div class="resume-card-top"><span class="resume-mark" aria-hidden="true">AK</span><span class="resume-kind">SOFTWARE ENGINEERING · ANGULAR</span></div>
+            <h3>Aravinthkumar L</h3>
+            <p class="resume-role">Senior Angular Developer · Senior Frontend Engineer</p>
+            <div class="resume-chips"><span>4+ years</span><span>Enterprise SaaS</span><span>Immediate joiner</span></div>
+            <div class="resume-rule"></div>
+            <div class="resume-stats" aria-label="Career highlights">
+              <div><strong>400+</strong><span>key results in a page performance fix</span></div>
+              <div><strong>10+</strong><span>reusable UI components delivered</span></div>
+              <div><strong>4</strong><span>developers mentored</span></div>
+            </div>
+            <div class="resume-actions"><a class="button primary" href="https://www.linkedin.com/in/aravinthkumar-l-221b49249/">Request the résumé on LinkedIn</a><span class="resume-hint">No form maze. Just a direct profile link.</span></div>
+          </article>
+          <div class="resume-aside">
+            <article class="resume-story" data-reveal><p class="eyebrow">Quick read</p><h3>Strong on the work that ships.</h3><p>Angular feature delivery, complex UI performance, reusable systems, and practical collaboration across product teams.</p></article>
+            <div class="resume-points">
+              <article class="resume-point" data-reveal><strong>Product ownership</strong><span>Delivered a Strategy Roadmap module end to end.</span></article>
+              <article class="resume-point" data-reveal><strong>Performance</strong><span>Improved a large OKR view using profiling and virtual scroll.</span></article>
+              <article class="resume-point" data-reveal><strong>Frontend craft</strong><span>Angular, TypeScript, RxJS, NgRx, and data visualizations.</span></article>
+              <article class="resume-point" data-reveal><strong>Team delivery</strong><span>Code reviews, sprint coordination, and mentoring.</span></article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <div class="contact-intro"><p class="eyebrow">Get in touch</p><h2 id="contact-title">A good conversation<br>starts with a clear link.</h2><p>Open to Senior Angular Developer and Senior Frontend Engineer opportunities.</p></div>
+        <div class="contact-grid">
+          <a class="contact-card" href="https://www.linkedin.com/in/aravinthkumar-l-221b49249/" target="_blank" rel="noreferrer"><span class="contact-icon" aria-hidden="true">in</span><span class="contact-copy"><small>LinkedIn</small><strong>View my profile</strong><span>For roles and professional conversations</span></span></a>
+          <a class="contact-card" href="https://github.com/Aravinthkumardev" target="_blank" rel="noreferrer"><span class="contact-icon" aria-hidden="true">GH</span><span class="contact-copy"><small>GitHub</small><strong>Browse my projects</strong><span>Code, demos, and frontend experiments</span></span></a>
+          <div class="contact-card"><span class="contact-icon" aria-hidden="true">IN</span><span class="contact-copy"><small>Location</small><strong>Tamil Nadu, India</strong><span>Open to suitable opportunities across India</span></span></div>
+          <div class="contact-card"><span class="contact-icon" aria-hidden="true">UI</span><span class="contact-copy"><small>Good fit for</small><strong>Angular &amp; frontend teams</strong><span>Let’s make a complex workflow feel simple</span></span></div>
+        </div>
+        <p class="contact-tail">Angular questions welcome. Mystery contact forms, less so.</p>
       </div>
     </section>
   </main>
