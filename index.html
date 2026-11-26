@@ -3,96 +3,513 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101410">
-  <meta name="description" content="Aravinthkumar L is a Senior Angular Developer building responsive enterprise SaaS experiences, data-heavy interfaces, and reusable frontend systems.">
-  <meta property="og:title" content="Aravinthkumar L — Senior Angular Developer">
-  <meta property="og:description" content="Enterprise Angular development, frontend performance, and thoughtful product UI.">
+  <meta name="theme-color" content="#10121b">
+  <meta name="description" content="Aravinthkumar L, Senior Angular Developer. Explore enterprise SaaS projects, practical bug fixes, and a live Angular performance demo.">
+  <meta property="og:title" content="Aravinthkumar L | Senior Angular Developer">
+  <meta property="og:description" content="Enterprise SaaS work, Angular bug fixes, and a live virtual scroll demo.">
   <meta property="og:type" content="website">
-  <title>Aravinthkumar L — Senior Angular Developer</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <title>Aravinthkumar L | Senior Angular Developer</title>
   <style>
-    :root{--ink:#111511;--muted:#747b72;--paper:#f6f7f2;--line:#e2e6dc;--lime:#c9f36a;--dark:#101410;--dark-2:#171d17;--white:#f6f7f2;--mono:'DM Mono',monospace;--sans:'DM Sans',sans-serif;--display:'Manrope',sans-serif;--max:1160px}
-    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button,a{-webkit-tap-highlight-color:transparent}.wrap{width:min(var(--max),calc(100% - 56px));margin:auto}.eyebrow{font:500 11px var(--mono);letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}.nav{position:sticky;top:0;z-index:10;background:rgba(246,247,242,.91);backdrop-filter:blur(14px);border-bottom:1px solid rgba(226,230,220,.8)}.nav-inner{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:11px;font-family:var(--display);font-size:14px;font-weight:800;letter-spacing:-.03em}.brand-mark{display:grid;place-items:center;width:32px;height:32px;border-radius:10px;background:var(--ink);color:var(--lime);font:500 13px var(--mono)}.nav-links{display:flex;align-items:center;gap:31px;font-size:12px;color:#5d645b}.nav-links a:hover{color:var(--ink)}.nav-cta{background:var(--ink);color:#fff!important;padding:11px 16px;border-radius:6px;font-weight:600}.hero{background:var(--dark);color:var(--white);min-height:620px;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:64px 64px;mask-image:linear-gradient(90deg,#000,transparent 88%)}.hero:after{content:"";position:absolute;width:580px;height:580px;right:-80px;top:-160px;border:1px solid rgba(201,243,106,.12);border-radius:50%;box-shadow:0 0 0 70px rgba(201,243,106,.025),0 0 0 140px rgba(201,243,106,.02)}.hero-inner{position:relative;z-index:1;min-height:620px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:48px;padding:76px 0 90px}.hero-kicker{display:flex;align-items:center;gap:10px;color:#bac1b8}.live-dot{width:7px;height:7px;background:var(--lime);border-radius:50%;box-shadow:0 0 0 5px rgba(201,243,106,.12)}.hero h1{font:600 clamp(48px,7.1vw,88px)/.99 var(--display);letter-spacing:-.075em;margin:33px 0 23px;max-width:740px}.hero h1 span{color:var(--lime)}.hero-copy{max-width:525px;color:#b4bcb1;font-size:15px;line-height:1.8}.hero-actions{display:flex;gap:12px;margin-top:31px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;gap:10px;border:1px solid #424a40;border-radius:6px;padding:13px 17px;font-size:12px;font-weight:700;transition:transform .2s,background .2s}.btn:hover{transform:translateY(-2px)}.btn-primary{background:var(--lime);border-color:var(--lime);color:var(--ink)}.btn-secondary:hover{background:#202720}.arrow{font:15px Arial,sans-serif}.hero-note{font:11px var(--mono);color:#8e978b;margin-top:23px}.hero-card{justify-self:end;width:min(100%,370px);position:relative}.terminal{border:1px solid #333b32;border-radius:10px;background:rgba(22,28,22,.92);box-shadow:0 26px 70px rgba(0,0,0,.28);overflow:hidden;transform:rotate(1.5deg)}.terminal-top{height:47px;border-bottom:1px solid #30372f;display:flex;align-items:center;padding:0 15px;gap:6px}.t-dot{height:7px;width:7px;border-radius:50%;background:#495147}.terminal-label{margin-left:auto;font:10px var(--mono);color:#7c8779}.terminal-body{padding:24px 23px 27px;font:12px/2.05 var(--mono);color:#c1c9be}.code-line{white-space:nowrap}.prompt{color:var(--lime)}.code-dim{color:#788475}.code-string{color:#d5e99d}.terminal-footer{display:flex;justify-content:space-between;border-top:1px solid #30372f;padding:13px 17px;font:9px var(--mono);color:#899286}.terminal-footer b{color:var(--lime);font-weight:400}.hero-stats{position:absolute;z-index:2;bottom:0;left:0;right:0;border-top:1px solid rgba(255,255,255,.1);background:rgba(16,20,16,.5)}.stats-inner{display:grid;grid-template-columns:repeat(4,1fr)}.stat{padding:20px 0;display:flex;align-items:center;gap:12px;border-right:1px solid rgba(255,255,255,.1)}.stat:not(:first-child){padding-left:30px}.stat:last-child{border:0}.stat strong{font:600 22px var(--display);letter-spacing:-.05em;color:var(--lime)}.stat span{font-size:10px;line-height:1.45;color:#a0a89e;max-width:90px}.section{padding:108px 0}.section-heading{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:43px}.section-heading h2{font:600 clamp(34px,5vw,54px)/1.06 var(--display);letter-spacing:-.065em;margin:12px 0 0}.section-heading p{max-width:365px;margin:0;color:var(--muted);font-size:13px;line-height:1.75}.about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:88px}.about-lead{font:500 21px/1.55 var(--display);letter-spacing:-.035em;margin:0}.about-copy{color:#60685e;font-size:14px;line-height:1.9;margin:0}.about-copy+p{margin-top:17px}.about-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:25px}.tag{font:10px var(--mono);border:1px solid var(--line);border-radius:99px;padding:8px 11px;color:#535b51}.work{background:#ecefe7}.projects{display:grid;grid-template-columns:1fr 1fr;gap:18px}.project{background:var(--paper);border:1px solid #dfe4d9;border-radius:9px;overflow:hidden}.project-visual{height:235px;background:var(--dark);position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}.project-visual.roadmap{background:#172019}.mini-window{width:78%;height:158px;background:#f4f6ef;border-radius:6px;box-shadow:0 18px 45px rgba(0,0,0,.25);padding:13px;transform:rotate(-2deg);position:relative}.mini-bar{height:9px;border-bottom:1px solid #dce1d7;margin-bottom:11px;display:flex;justify-content:space-between}.mini-bar:before{content:"";width:40px;height:3px;background:#222c20;border-radius:2px}.mini-bar:after{content:"";width:23px;height:4px;background:#c9f36a;border-radius:2px}.chart-row{display:flex;gap:5px;height:95px}.chart-col{background:#e5eadf;border-radius:3px;flex:1;position:relative;overflow:hidden}.chart-col i{position:absolute;bottom:0;left:0;right:0;background:#a3cc5c;border-radius:3px 3px 0 0}.chart-col:nth-child(1) i{height:48%}.chart-col:nth-child(2) i{height:72%}.chart-col:nth-child(3) i{height:38%}.chart-col:nth-child(4) i{height:86%}.chart-col:nth-child(5) i{height:62%}.chart-col:nth-child(6) i{height:96%}.roadmap-lines{position:absolute;inset:30px;display:flex;flex-direction:column;justify-content:space-around}.roadmap-line{height:20px;border-bottom:1px solid rgba(255,255,255,.14);position:relative}.roadmap-line:after{content:"";position:absolute;top:3px;height:7px;left:var(--left);width:var(--width);border-radius:99px;background:var(--color)}.roadmap-line:nth-child(1){--left:8%;--width:41%;--color:#c9f36a}.roadmap-line:nth-child(2){--left:27%;--width:49%;--color:#8ab49a}.roadmap-line:nth-child(3){--left:51%;--width:36%;--color:#dbb579}.roadmap-line:nth-child(4){--left:38%;--width:51%;--color:#9ba3d1}.visual-caption{position:absolute;left:18px;bottom:16px;color:#c0c8bd;font:9px var(--mono);letter-spacing:.04em}.project-body{padding:24px 26px 27px}.project-top{display:flex;justify-content:space-between;align-items:center;gap:10px}.project-type{font:10px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:#788171}.project-index{font:10px var(--mono);color:#9ba294}.project h3{font:600 22px var(--display);letter-spacing:-.045em;margin:15px 0 10px}.project p{font-size:12px;line-height:1.8;color:#626a60;margin:0}.project-impact{display:flex;gap:8px;align-items:center;margin-top:18px;font-size:10px;color:#425039;font-weight:700}.impact-dot{width:6px;height:6px;background:#8bbd39;border-radius:50%}.project-tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:17px}.project-tags span{font:9px var(--mono);padding:6px 8px;background:#eff2e9;border-radius:4px;color:#5b6457}.capabilities{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:8px;overflow:hidden}.capability{padding:28px 27px 31px;min-height:205px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}.capability:nth-child(3n){border-right:0}.capability:nth-child(n+4){border-bottom:0}.cap-number{font:10px var(--mono);color:#899283}.capability h3{font:600 17px var(--display);letter-spacing:-.03em;margin:25px 0 9px}.capability p{margin:0;color:var(--muted);font-size:11px;line-height:1.8}.experience{background:var(--dark);color:var(--white)}.experience .eyebrow{color:#9da79a}.experience .section-heading p{color:#9da79a}.timeline{border-top:1px solid #343c33;display:grid;grid-template-columns:1fr 2fr;gap:42px;padding-top:29px}.timeline-meta{font:10px var(--mono);color:#9da79a;line-height:1.8}.timeline-meta b{color:var(--lime);font-weight:400;display:block}.timeline-content h3{font:600 20px var(--display);letter-spacing:-.035em;margin:0 0 5px}.timeline-content .company{font:11px var(--mono);color:#a9b2a6}.timeline-content ul{padding-left:17px;margin:21px 0 0;color:#bac2b6;font-size:12px;line-height:1.9}.timeline-content li{padding-left:4px;margin-bottom:8px}.closing{padding:95px 0;background:var(--lime);color:var(--ink)}.closing-inner{display:flex;justify-content:space-between;align-items:center;gap:35px}.closing h2{font:600 clamp(36px,5vw,60px)/1.05 var(--display);letter-spacing:-.07em;margin:12px 0 12px;max-width:700px}.closing p{font-size:13px;color:#515c44;margin:0}.closing .eyebrow{color:#556242}.closing-link{white-space:nowrap;background:var(--ink);color:#fff;border-radius:6px;padding:15px 18px;font-size:11px;font-weight:700;display:inline-flex;align-items:center;gap:12px}.footer{background:var(--dark);color:#a0a99e;padding:23px 0}.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:20px;font:9px var(--mono)}.footer a{color:var(--lime)}.footer-brand{color:#e3e8df}.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}.reveal.visible{opacity:1;transform:none}
-    @media(max-width:800px){.wrap{width:min(var(--max),calc(100% - 38px))}.nav-inner{height:66px}.nav-links{gap:17px}.nav-links a:not(.nav-cta){display:none}.hero-inner{grid-template-columns:1fr;gap:48px;padding:78px 0 145px;min-height:auto}.hero{min-height:780px}.hero-card{justify-self:start;width:min(100%,400px)}.hero h1{font-size:clamp(54px,12vw,82px)}.hero-stats{bottom:0}.stats-inner{grid-template-columns:repeat(2,1fr)}.stat{padding:13px 0}.stat:not(:first-child){padding-left:13px}.stat:nth-child(2){border-right:0}.stat:nth-child(3){border-top:1px solid rgba(255,255,255,.1)}.stat:nth-child(4){border-top:1px solid rgba(255,255,255,.1)}.section{padding:78px 0}.section-heading{display:block;margin-bottom:30px}.section-heading p{margin-top:15px}.about-grid{grid-template-columns:1fr;gap:26px}.projects{grid-template-columns:1fr}.project-visual{height:220px}.capabilities{grid-template-columns:1fr 1fr}.capability{min-height:190px;border-right:1px solid var(--line)!important;border-bottom:1px solid var(--line)!important}.capability:nth-child(2n){border-right:0!important}.capability:nth-last-child(-n+2){border-bottom:0!important}.timeline{grid-template-columns:1fr;gap:14px}.closing-inner{align-items:flex-start;flex-direction:column}.closing-link{margin-top:5px}}
-    @media(max-width:440px){.nav-cta{padding:10px 12px}.hero h1{font-size:52px}.hero-copy{font-size:14px}.hero{min-height:765px}.hero-inner{padding-top:64px}.terminal-body{padding:20px 14px;font-size:10px}.terminal{transform:none}.stat strong{font-size:19px}.stat span{font-size:9px}.capabilities{grid-template-columns:1fr}.capability{border-right:0!important;border-bottom:1px solid var(--line)!important;min-height:auto;padding:22px}.capability:last-child{border-bottom:0!important}.capability h3{margin-top:17px}.footer-inner{align-items:flex-start;flex-direction:column}.project-body{padding:21px}}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
-  </style>
+:root {
+  color-scheme: dark;
+  --background: #10121b;
+  --surface: #171a28;
+  --surface-strong: #1c2131;
+  --paper: #f3f4f8;
+  --ink: #171a28;
+  --text: #f4f4fa;
+  --muted: #b4bbcd;
+  --light-muted: #4f5669;
+  --line: #353c51;
+  --paper-line: #d6dae5;
+  --lime: #d6fc83;
+  --violet: #c4b9ff;
+  --accent: #7056cc;
+  --max: 1160px;
+  --mono: "Cascadia Code", "SFMono-Regular", Consolas, monospace;
+  font-family: "Segoe UI", Inter, system-ui, sans-serif;
+  background: var(--background);
+  color: var(--text);
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { scroll-behavior: smooth; scroll-padding-top: 106px; }
+body { margin: 0; }
+a { color: inherit; }
+button { font: inherit; cursor: pointer; }
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid #a287ff; outline-offset: 4px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+p { margin: 0; line-height: 1.65; }
+h1, h2, h3 { margin: 0; line-height: 1.06; }
+section[id], details[id] { scroll-margin-top: 2rem; }
+.wrap { width: min(var(--max), calc(100% - 4rem)); margin-inline: auto; }
+.skip { position: fixed; left: .75rem; top: .75rem; z-index: 10; transform: translateY(-200%); padding: .75rem; background: var(--lime); color: var(--ink); border-radius: .5rem; }
+.skip:focus { transform: none; }
+header { position: sticky; z-index: 5; top: 0; border-bottom: 1px solid #2c3142; background: #10121bf2; backdrop-filter: blur(16px); }
+.nav { min-height: 74px; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.brand { display: inline-flex; gap: .63rem; align-items: center; font-weight: 750; letter-spacing: -.02em; text-decoration: none; white-space: nowrap; }
+.brand-mark { width: 35px; height: 35px; display: grid; place-items: center; font: 700 .8rem var(--mono); border-radius: 8px; color: var(--ink); background: var(--lime); letter-spacing: -.06em; }
+nav { display: flex; flex-wrap: wrap; gap: clamp(.7rem, 2.2vw, 1.65rem); }
+nav a { color: var(--muted); font-size: .9rem; font-weight: 650; text-decoration: none; }
+nav a:hover { color: var(--lime); }
+.hero { overflow: hidden; background: radial-gradient(ellipse at 88% 35%, #2a224c 0%, transparent 48%), #10121b; }
+.hero .wrap { position: relative; }
+.hero-grid { position: relative; display: grid; grid-template-columns: minmax(0, 1.13fr) minmax(0, .87fr); gap: clamp(2.2rem, 5.7vw, 5.25rem); align-items: center; padding-block: clamp(3.5rem, 6.5vw, 5.5rem); }
+.eyebrow, .tag-label { font: 650 .85rem/1.5 var(--mono); letter-spacing: .055em; text-transform: uppercase; }
+.eyebrow { color: var(--lime); margin-bottom: .85rem; }
+h1 { max-width: 13ch; font-size: clamp(3.25rem, 6.5vw, 6rem); letter-spacing: -.073em; }
+h1 span { color: var(--violet); }
+.intro { max-width: 38rem; font-size: clamp(1.06rem, 2vw, 1.22rem); color: var(--muted); margin-top: 1.27rem; }
+.hero-note { margin-top: 1rem; color: #c7c6df; font-size: .93rem; }
+.actions { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.55rem; }
+.button { min-height: 44px; padding: .69rem .92rem; display: inline-flex; align-items: center; justify-content: center; border: 1px solid transparent; border-radius: .65rem; font-size: .93rem; font-weight: 750; text-decoration: none; transition: transform .2s ease, background .2s ease; }
+.button:hover { transform: translateY(-2px); }
+.primary { background: var(--lime); color: #212a16; }
+.primary:hover { background: #e7ffb6; }
+.secondary { background: transparent; color: var(--text); border-color: #5c6380; }
+.secondary:hover { background: #23283b; }
+.dark { color: var(--ink); background: #fff; border-color: #c0c6d7; }
+.dark:hover { background: #e8e8fa; }
+.benchmark { position: relative; min-width: 0; margin: 0; border-radius: 1.25rem; background: #171a27; border: 1px solid #4c4568; box-shadow: 0 1.7rem 4rem #080913b0, 0 0 4rem #8c6cf426; }
+.benchmark::before { content: ""; position: absolute; z-index: -1; inset: -.7rem; border: 1px solid #8571c780; border-radius: 1.64rem; }
+.window-top { display: flex; gap: .42rem; align-items: center; padding: .9rem 1.18rem; border-bottom: 1px solid #353952; }
+.window-top i { width: 8px; height: 8px; border-radius: 50%; background: #687092; }
+.window-top i:nth-child(1) { background: #ff9e99; }
+.window-top i:nth-child(2) { background: #f1d499; }
+.window-top i:nth-child(3) { background: var(--lime); }
+.window-caption { margin-left: auto; color: #c3c8db; font: .83rem var(--mono); }
+.window-body { padding: clamp(1.05rem, 2.7vw, 1.7rem); }
+.window-body h2 { font-size: clamp(1.3rem, 2.35vw, 1.75rem); letter-spacing: -.035em; }
+.mode-switch { display: flex; flex-wrap: wrap; gap: .35rem; padding: .24rem; margin-top: 1rem; background: #111421; border: 1px solid #3d4562; border-radius: .52rem; }
+.mode-switch button { flex: 1 1 auto; padding: .49rem .62rem; border: 0; border-radius: .35rem; color: #e0e2f2; background: transparent; font-size: .91rem; font-weight: 670; }
+.mode-switch button[aria-pressed="true"] { color: #232139; background: var(--violet); }
+.metric { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .45rem 1rem; margin-top: 1.34rem; }
+.metric strong { font: 750 clamp(2.4rem, 5.2vw, 4.5rem)/1 var(--mono); letter-spacing: -.085em; color: var(--lime); }
+.metric-label { color: #c5cadc; font-size: .94rem; }
+.scale { height: .58rem; border-radius: 1rem; background: #343953; overflow: hidden; margin: .85rem 0 .8rem; }
+.scale i { display: block; height: 100%; width: 100%; background: linear-gradient(90deg, #9c82fb, var(--lime)); border-radius: inherit; transition: width .62s cubic-bezier(.22,.78,.25,1); }
+.sample { color: #b1b8ce; font-size: .9rem; margin-bottom: .85rem; }
+.benchmark a { color: var(--violet); text-underline-offset: .24em; font-size: .9rem; font-weight: 680; }
+.stats { margin: 0; padding: 1rem 0; border-block: 1px solid #343a50; display: grid; grid-template-columns: repeat(4, 1fr); }
+.stats > div { display: flex; align-items: center; gap: .75rem; padding: .58rem 1rem; border-right: 1px solid #343a50; }
+.stats > div:first-child { padding-left: 0; }
+.stats > div:last-child { border: 0; }
+.stats dt { color: var(--lime); font-size: clamp(1.4rem, 3vw, 2.15rem); font-weight: 780; letter-spacing: -.055em; white-space: nowrap; }
+.stats dd { margin: 0; font-size: .92rem; color: var(--muted); line-height: 1.4; }
+.section { padding-block: clamp(3.7rem, 8vw, 6.6rem); }
+.light { color: var(--ink); background: var(--paper); }
+.section-heading { display: flex; justify-content: space-between; align-items: end; gap: 1.15rem 2rem; margin-bottom: 1.65rem; }
+.section-heading h2, .contact h2 { font-size: clamp(2.25rem, 5vw, 4.2rem); letter-spacing: -.059em; }
+.section-heading > p { max-width: 29rem; color: var(--muted); }
+.light .eyebrow { color: #57449a; }
+.light .section-heading > p { color: var(--light-muted); }
+.case-tools { display: flex; align-items: center; flex-wrap: wrap; gap: .85rem; justify-content: space-between; margin-bottom: .95rem; }
+.filters { display: flex; flex-wrap: wrap; gap: .45rem; }
+.filters button { border: 1px solid #c2c8d8; background: transparent; color: #30374b; border-radius: 2rem; padding: .49rem .78rem; font-size: .9rem; font-weight: 690; }
+.filters button[aria-pressed="true"] { background: #29243c; border-color: #29243c; color: #fff; }
+.case-list { display: grid; gap: .64rem; }
+.case { border: 1px solid #d4d8e5; border-radius: .85rem; background: #fff; }
+.case[open] { border-color: #b3a0eb; }
+.case summary { display: grid; grid-template-columns: 10rem minmax(0, 1fr) auto; align-items: center; gap: .7rem .85rem; cursor: pointer; padding: 1rem 1.12rem; min-height: 70px; list-style: none; outline-offset: 1px; border-radius: .8rem; }
+.case summary::-webkit-details-marker { display: none; }
+.case summary:hover { background: #f4f3fb; }
+.case-label { width: fit-content; padding: .28rem .5rem; border-radius: .34rem; color: #553d93; background: #ede7fc; font-size: .84rem; font-weight: 750; }
+.case-label.performance { color: #385519; background: #e9f5d8; }
+.case-label.data { color: #28516f; background: #e3f2fb; }
+.case-label.ui { color: #754a24; background: #fff0dc; }
+.case-title { font-size: 1.12rem; font-weight: 740; letter-spacing: -.02em; }
+.case-icon { position: relative; width: 1.35rem; height: 1.35rem; border: 1px solid #b7bdd0; border-radius: .36rem; color: #5943a3; }
+.case-icon::before, .case-icon::after { content: ""; position: absolute; top: 50%; left: 50%; width: .58rem; height: 2px; background: currentColor; translate: -50% -50%; }
+.case-icon::after { rotate: 90deg; transition: rotate .18s ease; }
+.case[open] .case-icon::after { rotate: 0deg; }
+.case-detail { padding: 0 1.12rem 1.2rem; }
+.steps { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1rem; margin: 0; padding-block: 1rem; border-top: 1px solid var(--paper-line); }
+.steps dt { color: #4e367f; font-weight: 750; margin-bottom: .3rem; }
+.steps dd { margin: 0; color: #414857; line-height: 1.6; }
+.tags { display: flex; flex-wrap: wrap; gap: .38rem; margin: .15rem 0 0; padding: 0; list-style: none; }
+.tags li { border: 1px solid #444b64; border-radius: .37rem; color: #d4d7ea; padding: .28rem .5rem; line-height: 1.3; font-size: .85rem; }
+.light .tags li { background: #f2f0f9; border-color: transparent; color: #453961; }
+.grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .9rem; }
+.work-card { min-width: 0; border: 1px solid #3a425d; background: linear-gradient(150deg, #1e2234, #171a28); border-radius: .9rem; padding: 1.25rem; display: flex; flex-direction: column; }
+.work-card .tag-label { color: var(--violet); font-size: .79rem; }
+.work-card h3 { margin: .55rem 0 .68rem; font-size: 1.35rem; letter-spacing: -.025em; }
+.work-card p:not(.tag-label) { color: var(--muted); margin-bottom: .9rem; }
+.work-card .tags { margin-top: auto; }
+.skill-section { border-top: 1px solid #32384c; background: #171925; }
+.skill-card { min-width: 0; padding: 1.12rem; border: 1px solid #3b435e; border-radius: .78rem; background: #1a1e2d; }
+.skill-card h3 { font-size: 1.08rem; margin-bottom: .72rem; }
+.exp { display: grid; grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr); gap: clamp(1.3rem, 5vw, 4rem); }
+.exp h3 { font-size: 1.45rem; letter-spacing: -.032em; }
+.exp .role-date { color: var(--light-muted); margin: .4rem 0 .72rem; font-size: .91rem; }
+.exp p:not(.eyebrow) { line-height: 1.64; }
+.exp h2 { font-size: clamp(2rem, 4vw, 3.3rem); letter-spacing: -.05em; }
+.contact { padding-block: clamp(3.35rem, 7vw, 5.6rem); background: radial-gradient(ellipse at 85% 50%, #322950, transparent 70%), #121421; }
+.contact .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1.35rem 2rem; flex-wrap: wrap; }
+.contact p { color: var(--muted); margin-top: .63rem; }
+footer { border-top: 1px solid #343a50; }
+.footer { display: flex; flex-wrap: wrap; justify-content: space-between; padding-block: 1.05rem; gap: .5rem 1rem; color: #b8bfd5; font-size: .9rem; }
+.footer a { text-underline-offset: .22em; }
+.hero-copy { animation: enter .68s both ease-out; }
+.benchmark { animation: enter .82s .12s both ease-out; }
+@keyframes enter { from { opacity: 0; transform: translateY(19px); } to { opacity: 1; transform: translateY(0); } }
+[data-reveal].reveal-ready { transition: transform .55s ease, opacity .55s ease; }
+[data-reveal].reveal-pending { transform: translateY(15px); opacity: 0; }
+@media (max-width: 57rem) {
+  .hero-grid { grid-template-columns: minmax(0, 1fr); }
+  h1 { max-width: 16ch; }
+  .benchmark { max-width: 36rem; }
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stats { grid-template-columns: repeat(2, 1fr); }
+  .stats > div:nth-child(2) { border: 0; }
+  .stats > div:nth-child(3) { padding-left: 0; }
+}
+@media (max-width: 40rem) {
+  .wrap { width: calc(100% - 2rem); }
+  .nav { flex-wrap: wrap; gap: .65rem; min-height: 0; padding-block: .8rem; }
+  .nav nav { width: 100%; }
+  .hero-grid { padding-block: 3.25rem; }
+  .benchmark::before { inset: -.33rem; }
+  h1 { font-size: clamp(2.92rem, 11vw, 4.4rem); }
+  .section-heading { align-items: start; flex-direction: column; }
+  .case summary { grid-template-columns: minmax(0,1fr) auto; row-gap: .4rem; padding: .86rem .9rem; }
+  .case-label { grid-row: 1; }
+  .case-title { grid-row: 2; }
+  .case-icon { grid-column: 2; grid-row: 1 / span 2; }
+  .case-detail { padding-inline: .9rem; }
+  .steps, .exp, .grid { grid-template-columns: minmax(0,1fr); }
+  .steps { gap: .8rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  [data-reveal].reveal-pending { opacity: 1; transform: none; }
+}
+</style>
 </head>
 <body>
-  <header class="nav">
-    <div class="wrap nav-inner">
-      <a class="brand" href="#top" aria-label="Aravinthkumar home"><span class="brand-mark">AK</span><span>ARAVINTHKUMAR L</span></a>
-      <nav class="nav-links" aria-label="Main navigation"><a href="#about">About</a><a href="#work">Selected work</a><a href="#experience">Experience</a><a class="nav-cta" href="https://www.linkedin.com/in/aravinthkumar-l-221b49249/" target="_blank" rel="noreferrer">Connect <span class="arrow">↗</span></a></nav>
+  <a class="skip" href="#top">Skip to content</a>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">AK</span> Aravinthkumar L</a>
+      <nav aria-label="Main navigation">
+        <a href="#work">Work</a><a href="#fixes">Bug fixes</a><a href="#capabilities">Skills</a><a href="#experience">Experience</a>
+      </nav>
     </div>
   </header>
   <main id="top">
-    <section class="hero">
-      <div class="wrap hero-inner">
-        <div>
-          <div class="eyebrow hero-kicker"><span class="live-dot"></span> Senior Angular Developer · Tamil Nadu, India</div>
-          <h1>Building web<br>experiences that<br><span>move work forward.</span></h1>
-          <p class="hero-copy">I’m Aravinthkumar, a frontend engineer with 4+ years of experience turning complex SaaS workflows into clear, responsive Angular products.</p>
-          <div class="hero-actions"><a class="btn btn-primary" href="#work">Explore my work <span class="arrow">↓</span></a><a class="btn btn-secondary" href="https://www.linkedin.com/in/aravinthkumar-l-221b49249/" target="_blank" rel="noreferrer">View LinkedIn <span class="arrow">↗</span></a></div>
-          <div class="hero-note">ANGULAR · TYPESCRIPT · RXJS · ENTERPRISE SAAS</div>
+    <section class="hero" id="about" aria-labelledby="hero-title">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Senior Angular Developer · Tamil Nadu, India</p>
+            <h1 id="hero-title">I build Angular apps. <span>I make them faster.</span></h1>
+            <p class="intro">I’m Aravinthkumar. I have 4+ years of experience building enterprise SaaS interfaces, repairing slow Angular views, and helping teams ship reusable frontend components.</p>
+            <div class="actions">
+              <a class="button primary" href="#fixes">Explore the bug fixes</a>
+              <a class="button secondary" href="https://www.linkedin.com/in/aravinthkumar-l-221b49249/">Connect on LinkedIn</a>
+            </div>
+            <p class="hero-note">My favorite performance review uses Chrome DevTools.</p>
+          </div>
+          <figure class="benchmark" aria-labelledby="bench-title">
+            <figcaption class="window-top"><i aria-hidden="true"></i><i aria-hidden="true"></i><i aria-hidden="true"></i><span class="window-caption">Angular performance demo</span></figcaption>
+            <div class="window-body">
+              <h2 id="bench-title">How many rows need to render?</h2>
+              <div class="mode-switch" role="group" aria-label="Rendering mode" hidden>
+                <button type="button" aria-pressed="true" data-rows="1000">Standard</button>
+                <button type="button" aria-pressed="false" data-rows="11">Virtual scroll</button>
+              </div>
+              <div class="metric" aria-live="polite">
+                <strong id="row-count">1,000</strong><span class="metric-label">rows in the DOM</span>
+              </div>
+              <div class="scale" aria-hidden="true"><i></i></div>
+              <p class="sample">One Chromium run at the top of a list of 1,000 synthetic records.</p>
+              <a href="https://aravinthkumardev.github.io/angular-portfolio/dashboard/index.html">Try the live dashboard</a>
+            </div>
+          </figure>
         </div>
-        <div class="hero-card" aria-label="Code editor illustration">
-          <div class="terminal"><div class="terminal-top"><i class="t-dot"></i><i class="t-dot"></i><i class="t-dot"></i><span class="terminal-label">frontend.engineer.ts</span></div><div class="terminal-body">
-            <div class="code-line"><span class="prompt">const</span> engineer = {</div>
-            <div class="code-line">&nbsp; role: <span class="code-string">'Angular Developer'</span>,</div>
-            <div class="code-line">&nbsp; experience: <span class="code-string">'4+ years'</span>,</div>
-            <div class="code-line">&nbsp; focus: [</div>
-            <div class="code-line">&nbsp;&nbsp; <span class="code-string">'product UI'</span>,</div>
-            <div class="code-line">&nbsp;&nbsp; <span class="code-string">'performance'</span>,</div>
-            <div class="code-line">&nbsp;&nbsp; <span class="code-string">'reusable systems'</span></div>
-            <div class="code-line">&nbsp; ],</div>
-            <div class="code-line">&nbsp; status: <span class="code-string">'open to opportunities'</span></div>
-            <div class="code-line">};</div>
-          </div><div class="terminal-footer"><span>BUILDING WITH PURPOSE</span><b>● AVAILABLE</b></div></div>
-        </div>
+        <dl class="stats" aria-label="Experience highlights">
+          <div><dt>4+</dt><dd>years building SaaS interfaces</dd></div>
+          <div><dt>400+</dt><dd>key results on the optimized OKR page</dd></div>
+          <div><dt>10+</dt><dd>reusable UI components built</dd></div>
+          <div><dt>4</dt><dd>developers mentored</dd></div>
+        </dl>
       </div>
-      <div class="hero-stats"><div class="wrap stats-inner"><div class="stat"><strong>4+</strong><span>years building Angular products</span></div><div class="stat"><strong>400+</strong><span>key results handled on a data-heavy page</span></div><div class="stat"><strong>10+</strong><span>reusable UI components built</span></div><div class="stat"><strong>4</strong><span>developers mentored and supported</span></div></div></div>
     </section>
-    <section class="section" id="about"><div class="wrap">
-      <div class="section-heading reveal"><div><div class="eyebrow">01 / A little about me</div><h2>Thoughtful UI.<br>Reliable engineering.</h2></div><p>Good frontend work makes complicated things feel straightforward. That’s the standard I bring to every feature.</p></div>
-      <div class="about-grid reveal"><p class="about-lead">I build the parts of software people rely on every day: clear workflows, fast data views, and dependable interfaces.</p><div><p class="about-copy">At Profit.co, I worked across OKR and Strategy Roadmap experiences for an enterprise SaaS platform. My work ranged from reusable Angular components and real-time updates to large data views, roadmap visualizations, and PDF export.</p><p class="about-copy">I also coordinated sprint work, reviewed code, and mentored four developers. I value practical solutions, readable code, and steady collaboration with product and engineering teams.</p><div class="about-tags"><span class="tag">Angular 14–22</span><span class="tag">TypeScript</span><span class="tag">RxJS</span><span class="tag">NgRx</span><span class="tag">D3.js</span><span class="tag">Highcharts</span><span class="tag">Performance</span></div></div></div>
-    </div></section>
-    <section class="section work" id="work"><div class="wrap">
-      <div class="section-heading reveal"><div><div class="eyebrow">02 / Selected work</div><h2>Complex products,<br>made usable.</h2></div><p>A few representative examples from my work on enterprise OKR and planning software. Details are generalized to respect product confidentiality.</p></div>
-      <div class="projects">
-        <article class="project reveal"><div class="project-visual"><div class="mini-window"><div class="mini-bar"></div><div class="chart-row"><div class="chart-col"><i></i></div><div class="chart-col"><i></i></div><div class="chart-col"><i></i></div><div class="chart-col"><i></i></div><div class="chart-col"><i></i></div><div class="chart-col"><i></i></div></div></div><span class="visual-caption">OKR PERFORMANCE · DATA VIEW</span></div><div class="project-body"><div class="project-top"><span class="project-type">Product performance</span><span class="project-index">01</span></div><h3>Responsive OKR experience</h3><p>Improved a data-heavy objectives and key results page that became unresponsive with hundreds of objectives and 400+ key results. Applied virtual scrolling, OnPush change detection, trackBy, and progressive loading patterns.</p><div class="project-impact"><i class="impact-dot"></i> Restored smooth loading and scrolling</div><div class="project-tags"><span>Angular CDK</span><span>OnPush</span><span>trackBy</span><span>Performance profiling</span></div></div></article>
-        <article class="project reveal"><div class="project-visual roadmap"><div class="roadmap-lines"><div class="roadmap-line"></div><div class="roadmap-line"></div><div class="roadmap-line"></div><div class="roadmap-line"></div></div><span class="visual-caption">STRATEGY ROADMAP · TIMELINE VIEW</span></div><div class="project-body"><div class="project-top"><span class="project-type">End-to-end product delivery</span><span class="project-index">02</span></div><h3>Strategy Roadmap module</h3><p>Delivered roadmap, theme, and sub-theme workflows with list and detail views, Gantt timeline and D3 tree visualizations, OKR associations, role-aware actions, and multi-page PDF export.</p><div class="project-impact"><i class="impact-dot"></i> Shipped a full planning workflow</div><div class="project-tags"><span>Angular</span><span>DHTMLX Gantt</span><span>D3.js</span><span>jsPDF</span></div></div></article>
+    <section class="section light" id="fixes" aria-labelledby="fixes-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <div><p class="eyebrow">Debugging</p><h2 id="fixes-title">Bugs I’ve fixed</h2></div>
+          <p>Open a case to see what broke, what I changed, and how the product behaved afterward.</p>
+        </div>
+        <div class="case-tools" hidden>
+          <div class="filters" role="group" aria-label="Filter bug fixes">
+            <button type="button" data-filter="all" aria-pressed="true">All fixes</button>
+            <button type="button" data-filter="performance" aria-pressed="false">Performance</button>
+            <button type="button" data-filter="data" aria-pressed="false">Data</button>
+            <button type="button" data-filter="build" aria-pressed="false">Build</button>
+            <button type="button" data-filter="ui" aria-pressed="false">UI &amp; reports</button>
+          </div>
+          <button type="button" class="button dark" id="surprise">Surprise me with a bug</button>
+        </div>
+        <span id="case-count" role="status" class="sr-only"></span>
+        <div class="case-list">
+      <details class="case" id="okr-freeze" data-category="performance" open>
+        <summary>
+          <span class="case-label performance">Performance</span>
+          <span class="case-title">The OKR page froze with 400+ key results</span>
+          <span class="case-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="case-detail">
+          <dl class="steps">
+            <div><dt>What broke</dt><dd>An OKR view with hundreds of objectives became unresponsive when it had to render large lists and process updates on the main thread.</dd></div>
+            <div><dt>What I changed</dt><dd>Used Chrome DevTools to find long tasks. Applied CDK Virtual Scroll, OnPush and trackBy, and reduced expensive data processing on the UI thread.</dd></div>
+            <div><dt>What improved</dt><dd>The page loaded and scrolled smoothly with the large dataset.</dd></div>
+          </dl>
+          <ul class="tags" aria-label="Tools and techniques"><li>Chrome DevTools</li><li>CDK Virtual Scroll</li><li>OnPush</li><li>trackBy</li></ul>
+        </div>
+      </details>
+      <details class="case" id="check-in-history" data-category="data">
+        <summary>
+          <span class="case-label data">Data correctness</span>
+          <span class="case-title">Parent check-in history missed sub-key result updates</span>
+          <span class="case-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="case-detail">
+          <dl class="steps">
+            <div><dt>What broke</dt><dd>A sub-key result could change while its parent’s check-in history still showed an older result.</dd></div>
+            <div><dt>What I changed</dt><dd>Updated the data flow so changes from department, team, and user views were reflected in the parent key result’s history.</dd></div>
+            <div><dt>What improved</dt><dd>The parent history reflected the sub-key result changes across those product views.</dd></div>
+          </dl>
+          <ul class="tags" aria-label="Tools and techniques"><li>Angular</li><li>RxJS</li><li>REST APIs</li></ul>
+        </div>
+      </details>
+      <details class="case" id="standalone-import-cycle" data-category="build">
+        <summary>
+          <span class="case-label build">Build &amp; architecture</span>
+          <span class="case-title">Standalone components hit a circular dependency</span>
+          <span class="case-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="case-detail">
+          <dl class="steps">
+            <div><dt>What broke</dt><dd>A circular reference between standalone components caused a loading problem.</dd></div>
+            <div><dt>What I changed</dt><dd>Used dynamic component loading for the affected view and forwardRef to defer the Angular component reference.</dd></div>
+            <div><dt>What improved</dt><dd>Resolved the circular dependency in the affected component flow.</dd></div>
+          </dl>
+          <ul class="tags" aria-label="Tools and techniques"><li>Standalone components</li><li>forwardRef</li><li>Dynamic loading</li></ul>
+        </div>
+      </details>
+      <details class="case" id="duplicate-requests" data-category="performance">
+        <summary>
+          <span class="case-label performance">Performance</span>
+          <span class="case-title">Rapid input triggered duplicate API calls</span>
+          <span class="case-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="case-detail">
+          <dl class="steps">
+            <div><dt>What broke</dt><dd>Closely spaced UI changes could send repeated requests.</dd></div>
+            <div><dt>What I changed</dt><dd>Debounced rapid input and removed duplicate API triggers in the affected data flow.</dd></div>
+            <div><dt>What improved</dt><dd>The UI made fewer unnecessary requests while users were changing inputs.</dd></div>
+          </dl>
+          <ul class="tags" aria-label="Tools and techniques"><li>RxJS</li><li>debounceTime</li><li>HttpClient</li></ul>
+        </div>
+      </details>
+      <details class="case" id="okr-filters" data-category="data">
+        <summary>
+          <span class="case-label data">Data correctness</span>
+          <span class="case-title">OKR filters and period visibility were inconsistent</span>
+          <span class="case-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="case-detail">
+          <dl class="steps">
+            <div><dt>What broke</dt><dd>Filter results and period or date visibility behaved inconsistently in some OKR views.</dd></div>
+            <div><dt>What I changed</dt><dd>Corrected the filter and visibility logic in the affected views.</dd></div>
+            <div><dt>What improved</dt><dd>The views reflected the intended filter selection and period or date rules.</dd></div>
+          </dl>
+          <ul class="tags" aria-label="Tools and techniques"><li>Angular</li><li>OKR cockpit</li><li>Filter state</li></ul>
+        </div>
+      </details>
+      <details class="case" id="cockpit-resize" data-category="ui">
+        <summary>
+          <span class="case-label ui">UI &amp; reports</span>
+          <span class="case-title">Cockpit chart tables needed to resize with their view</span>
+          <span class="case-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="case-detail">
+          <dl class="steps">
+            <div><dt>What broke</dt><dd>Tables inside cockpit charts needed to adapt when their display area changed.</dd></div>
+            <div><dt>What I changed</dt><dd>Updated table sizing behavior in the cockpit charts.</dd></div>
+            <div><dt>What improved</dt><dd>The table adapts to the space available in the chart view.</dd></div>
+          </dl>
+          <ul class="tags" aria-label="Tools and techniques"><li>Angular</li><li>Cockpit charts</li><li>Responsive UI</li></ul>
+        </div>
+      </details>
+      <details class="case" id="pdf-pagination" data-category="ui">
+        <summary>
+          <span class="case-label ui">UI &amp; reports</span>
+          <span class="case-title">Wide and tall visuals needed readable PDF page breaks</span>
+          <span class="case-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="case-detail">
+          <dl class="steps">
+            <div><dt>What broke</dt><dd>Gantt and tree views could exceed the printable width or height.</dd></div>
+            <div><dt>What I changed</dt><dd>Handled horizontal and vertical page splits when exporting the rendered layouts.</dd></div>
+            <div><dt>What improved</dt><dd>Large diagrams could be exported across multiple PDF pages.</dd></div>
+          </dl>
+          <ul class="tags" aria-label="Tools and techniques"><li>jsPDF</li><li>html2canvas</li><li>Gantt and tree views</li></ul>
+        </div>
+      </details>
+        </div>
       </div>
-    </div></section>
-    <section class="section" id="capabilities"><div class="wrap">
-      <div class="section-heading reveal"><div><div class="eyebrow">03 / What I bring</div><h2>From component<br>to product flow.</h2></div><p>Hands-on frontend delivery with an eye on performance, maintainability, and the experience across the whole feature.</p></div>
-      <div class="capabilities reveal">
-        <article class="capability"><span class="cap-number">01 — ENGINEERING</span><h3>Angular applications</h3><p>Standalone components, routing, forms, Signals, dependency injection, and modular frontend architecture.</p></article>
-        <article class="capability"><span class="cap-number">02 — REACTIVE UI</span><h3>State &amp; API flows</h3><p>RxJS, Observables, NgRx, REST integration, interceptors, and Pusher-based real-time updates.</p></article>
-        <article class="capability"><span class="cap-number">03 — PERFORMANCE</span><h3>Large data interfaces</h3><p>Virtual scroll, lazy loading, pagination, OnPush, trackBy, and browser profiling for responsive pages.</p></article>
-        <article class="capability"><span class="cap-number">04 — VISUALIZATION</span><h3>Complex information</h3><p>Interactive charts, Gantt timelines, tree views, and printable PDF exports.</p></article>
-        <article class="capability"><span class="cap-number">05 — UI SYSTEMS</span><h3>Reusable components</h3><p>Shared filters, dropdowns, date pickers, quick views, and consistent cross-product patterns.</p></article>
-        <article class="capability"><span class="cap-number">06 — TEAMWORK</span><h3>Delivery &amp; mentoring</h3><p>Sprint coordination, thoughtful code reviews, task planning, and hands-on developer mentoring.</p></article>
+    </section>
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <div><p class="eyebrow">Portfolio</p><h2 id="work-title">Selected work</h2></div>
+          <p>Features, integrations, and frontend systems I worked on for Profit.co’s enterprise SaaS product.</p>
+        </div>
+        <div class="grid">
+        <article class="work-card" data-reveal>
+          <p class="tag-label">Product feature</p>
+          <h3>Strategy Roadmap</h3>
+          <p>Delivered roadmap, theme, and sub-theme workflows from editing to detail views. Built a Gantt timeline, D3 tree, OKR associations, role-based visibility, and PDF export.</p>
+          <ul class="tags" aria-label="Tools and techniques"><li>Angular</li><li>DHTMLX Gantt</li><li>D3.js</li><li>jsPDF</li></ul>
+        </article>
+        <article class="work-card" data-reveal>
+          <p class="tag-label">Enterprise SaaS</p>
+          <h3>OKR check-ins and cockpit drilldowns</h3>
+          <p>Built check-in history, quick and present views, cockpit drilldowns, and the redesigned check-in panel for objectives and key results.</p>
+          <ul class="tags" aria-label="Tools and techniques"><li>Angular</li><li>RxJS</li><li>REST APIs</li></ul>
+        </article>
+        <article class="work-card" data-reveal>
+          <p class="tag-label">Platform modernization</p>
+          <h3>Angular upgrades</h3>
+          <p>Worked through incremental upgrades from Angular 16 to 21 and introduced standalone components and Signals where they fit existing workflows.</p>
+          <ul class="tags" aria-label="Tools and techniques"><li>Angular CLI</li><li>Standalone components</li><li>Signals</li></ul>
+        </article>
+        <article class="work-card" data-reveal>
+          <p class="tag-label">Component architecture</p>
+          <h3>Reusable UI components</h3>
+          <p>Built 10+ shared components, including assignee dropdowns, date pickers, quick views, and filters used across the product.</p>
+          <ul class="tags" aria-label="Tools and techniques"><li>Angular Material</li><li>TypeScript</li><li>ng-bootstrap</li></ul>
+        </article>
+        <article class="work-card" data-reveal>
+          <p class="tag-label">Integrations</p>
+          <h3>Collaborative rich text</h3>
+          <p>Integrated Codox with Quill and TinyMCE, including custom formats for rich-text collaboration.</p>
+          <ul class="tags" aria-label="Tools and techniques"><li>Quill</li><li>TinyMCE</li><li>Codox</li></ul>
+        </article>
+        <article class="work-card" data-reveal>
+          <p class="tag-label">Integrations</p>
+          <h3>Live product updates</h3>
+          <p>Connected Pusher events to Angular data flows so product screens could refresh when updates arrived.</p>
+          <ul class="tags" aria-label="Tools and techniques"><li>Pusher</li><li>WebSocket</li><li>RxJS</li></ul>
+        </article>
+        </div>
       </div>
-    </div></section>
-    <section class="section experience" id="experience"><div class="wrap">
-      <div class="section-heading reveal"><div><div class="eyebrow">04 / Experience</div><h2>Building for real<br>product teams.</h2></div><p>Enterprise SaaS delivery with a mix of individual contribution, feature ownership, and team support.</p></div>
-      <div class="timeline reveal"><div class="timeline-meta"><b>JUL 2022 — OCT 2026</b>Tamil Nadu, India<br>4 years 3 months</div><div class="timeline-content"><h3>Senior Software Engineer — Angular Frontend</h3><div class="company">Profit Apps India Pvt Limited · Profit.co</div><ul><li>Built and maintained Angular experiences across OKR, roadmap, reporting, and task workflows.</li><li>Developed a complete Strategy Roadmap module and improved large OKR views used with 400+ key results.</li><li>Created 10+ reusable components and supported delivery through reviews, sprint coordination, and mentoring four developers.</li></ul></div></div>
-    </div></section>
-    <section class="closing"><div class="wrap closing-inner"><div><div class="eyebrow">Have a role in mind?</div><h2>Let’s build something useful.</h2><p>Open to Senior Angular Developer and Senior Frontend Engineer opportunities.</p></div><a class="closing-link" href="https://www.linkedin.com/in/aravinthkumar-l-221b49249/" target="_blank" rel="noreferrer">Connect on LinkedIn <span class="arrow">↗</span></a></div></section>
+    </section>
+    <section class="section skill-section" id="capabilities" aria-labelledby="skills-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <div><p class="eyebrow">Technical skills</p><h2 id="skills-title">Tools I use in Angular projects</h2></div>
+        </div>
+        <div class="grid">
+        <article class="skill-card" data-reveal><h3>Angular</h3><ul class="tags" aria-label="Tools and techniques"><li>Standalone components</li><li>Signals</li><li>Angular Router</li><li>Reactive Forms</li><li>Dependency injection</li><li>HTTP interceptors</li></ul></article>
+        <article class="skill-card" data-reveal><h3>State and APIs</h3><ul class="tags" aria-label="Tools and techniques"><li>TypeScript</li><li>RxJS</li><li>NgRx</li><li>BehaviorSubject</li><li>HttpClient</li><li>REST APIs</li></ul></article>
+        <article class="skill-card" data-reveal><h3>Performance</h3><ul class="tags" aria-label="Tools and techniques"><li>Chrome DevTools</li><li>CDK Virtual Scroll</li><li>OnPush</li><li>trackBy</li><li>Lazy loading</li><li>Web Workers</li></ul></article>
+        <article class="skill-card" data-reveal><h3>Interface development</h3><ul class="tags" aria-label="Tools and techniques"><li>Angular Material</li><li>Bootstrap</li><li>Tailwind CSS</li><li>ng-bootstrap</li><li>HTML</li><li>CSS</li></ul></article>
+        <article class="skill-card" data-reveal><h3>Charts and reporting</h3><ul class="tags" aria-label="Tools and techniques"><li>Highcharts</li><li>D3.js</li><li>DHTMLX Gantt</li><li>DHTMLX Scheduler</li><li>jsPDF</li><li>html2canvas</li></ul></article>
+        <article class="skill-card" data-reveal><h3>Integrations and delivery</h3><ul class="tags" aria-label="Tools and techniques"><li>Pusher</li><li>WebSocket</li><li>Quill</li><li>TinyMCE</li><li>Codox</li><li>Git</li><li>Angular CLI</li><li>Code reviews</li></ul></article>
+        </div>
+      </div>
+    </section>
+    <section class="section light" id="experience" aria-labelledby="experience-title">
+      <div class="wrap exp">
+        <div><p class="eyebrow">Experience</p><h2 id="experience-title">Enterprise SaaS development</h2></div>
+        <div>
+          <h3>Senior Software Engineer, Angular Frontend</h3>
+          <p class="role-date">Profit Apps India Pvt Ltd (Profit.co) · July 2022 to October 2026 · Madurai, India</p>
+          <p>I contributed across OKR and frontend framework modules, delivered product features, reviewed code, and helped four developers with sprint work and technical decisions.</p>
+        </div>
+      </div>
+    </section>
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <div><h2 id="contact-title">Let’s talk Angular.</h2><p>Open to Senior Angular Developer and Senior Frontend Engineer roles.</p></div>
+        <a class="button primary" href="https://www.linkedin.com/in/aravinthkumar-l-221b49249/">Connect on LinkedIn</a>
+      </div>
+    </section>
   </main>
-  <footer class="footer"><div class="wrap footer-inner"><span class="footer-brand">© <span id="year">2026</span> Aravinthkumar L · Built with Angular thinking and plain HTML/CSS.</span><a href="#top">Back to top ↑</a></div></footer>
+  <footer><div class="wrap footer"><span>Aravinthkumar L</span><a href="#top">Back to top</a></div></footer>
   <script>
-    const year = document.getElementById('year');
-    if (year) year.textContent = new Date().getFullYear();
-    const revealItems = document.querySelectorAll('.reveal');
-    if ('IntersectionObserver' in window) {
-      const observer = new IntersectionObserver(entries => entries.forEach(entry => {
-        if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
-      }), { threshold: 0.12 });
-      revealItems.forEach(item => observer.observe(item));
-    } else revealItems.forEach(item => item.classList.add('visible'));
-  </script>
+(() => {
+  const demo = document.querySelector('.mode-switch');
+  const value = document.getElementById('row-count');
+  const bar = document.querySelector('.scale i');
+  demo.hidden = false;
+
+  demo.addEventListener('click', (event) => {
+    const button = event.target.closest('button[data-rows]');
+    if (!button) return;
+    for (const mode of demo.querySelectorAll('button')) {
+      mode.setAttribute('aria-pressed', String(mode === button));
+    }
+    const rows = Number(button.dataset.rows);
+    value.textContent = rows.toLocaleString('en-US');
+    bar.style.width = String(rows / 10) + '%';
+  });
+
+  const tools = document.querySelector('.case-tools');
+  const filters = tools.querySelector('.filters');
+  const status = document.getElementById('case-count');
+  const cases = Array.from(document.querySelectorAll('.case'));
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let previousPick = null;
+  tools.hidden = false;
+
+  filters.addEventListener('click', (event) => {
+    const button = event.target.closest('button[data-filter]');
+    if (!button) return;
+    for (const filter of filters.querySelectorAll('button')) {
+      filter.setAttribute('aria-pressed', String(filter === button));
+    }
+    const selected = button.dataset.filter;
+    for (const item of cases) {
+      item.hidden = selected !== 'all' && item.dataset.category !== selected;
+    }
+    const count = cases.filter((item) => !item.hidden).length;
+    status.textContent = count + (count === 1 ? ' bug fix shown.' : ' bug fixes shown.');
+  });
+
+  document.getElementById('surprise').addEventListener('click', () => {
+    const visible = cases.filter((item) => !item.hidden);
+    const candidates = visible.length > 1 ? visible.filter((item) => item !== previousPick) : visible;
+    const item = candidates[Math.floor(Math.random() * candidates.length)];
+    if (!item) return;
+    previousPick = item;
+    item.open = true;
+    item.querySelector('summary').focus({ preventScroll: true });
+    item.scrollIntoView({ behavior: reduce.matches ? 'auto' : 'smooth', block: 'start' });
+  });
+
+  const fromLink = cases.find((item) => '#' + item.id === location.hash);
+  if (fromLink) fromLink.open = true;
+
+  if (!reduce.matches && 'IntersectionObserver' in window) {
+    const elements = document.querySelectorAll('[data-reveal]');
+    const observer = new IntersectionObserver((entries) => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        entry.target.classList.remove('reveal-pending');
+        observer.unobserve(entry.target);
+      }
+    }, { threshold: .08 });
+    for (const element of elements) {
+      element.classList.add('reveal-ready');
+      if (element.getBoundingClientRect().top > innerHeight) element.classList.add('reveal-pending');
+      observer.observe(element);
+    }
+  }
+})();
+</script>
 </body>
 </html>
